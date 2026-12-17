@@ -12,7 +12,6 @@ import org.scalatest.BeforeAndAfterAll
 import org.scalatest.flatspec.AnyFlatSpec
 import org.scalatest.matchers.should.Matchers._
 import uk.gov.nationalarchives.BackendCheckUtils._
-import uk.gov.nationalarchives.RedactedFileMatcher._
 import uk.gov.nationalarchives.tdr.common.utils.statuses.StatusValues.NoOriginalFileValue
 
 import java.io.{ByteArrayInputStream, ByteArrayOutputStream}
